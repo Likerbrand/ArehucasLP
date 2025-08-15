@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <text y=".9em" font-size="90">💡</text>
+  <style>
+    text {
+      filter: sepia(1) saturate(10000%) hue-rotate(320deg);
+    }
+  </style>
+</svg>
