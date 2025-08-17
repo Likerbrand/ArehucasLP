@@ -39,10 +39,28 @@ document.addEventListener('DOMContentLoaded', function() {
     // FAQ Accordion
     const faqItems = document.querySelectorAll('.faq-item');
 
-    faqItems.forEach(item => {
+    faqItems.forEach((item, index) => {
         const question = item.querySelector('.faq-question');
+        const answer = item.querySelector('.faq-answer');
+
+        // Set ARIA attributes and tabindex
+        question.setAttribute('role', 'button');
+        question.setAttribute('tabindex', '0');
+        question.setAttribute('aria-expanded', 'false');
+        answer.setAttribute('id', `faq-answer-${index + 1}`); // Ensure IDs are unique
+        question.setAttribute('aria-controls', `faq-answer-${index + 1}`);
+
         question.addEventListener('click', () => {
+            const isExpanded = question.getAttribute('aria-expanded') === 'true';
             item.classList.toggle('active');
+            question.setAttribute('aria-expanded', !isExpanded);
+        });
+
+        question.addEventListener('keydown', (event) => {
+            if (event.key === 'Enter' || event.key === ' ' || event.key === 'Spacebar') { // 'Spacebar' for older browsers
+                event.preventDefault(); // Prevent scrolling when spacebar is pressed
+                question.click(); // Simulate a click
+            }
         });
     });
 });
