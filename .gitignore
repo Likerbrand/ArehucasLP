@@ -4,3 +4,6 @@ dist/
 build/
 .tmp/
 .env
+
+# Local Netlify folder
+.netlify

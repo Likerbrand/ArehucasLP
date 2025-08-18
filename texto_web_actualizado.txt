@@ -1,0 +1,65 @@
+# Texto de la página Arehucas.com (Actualizado)
+
+## HERO SECTION
+Título: La revelación de un secreto AREHUCAS
+Subtítulo: El arte de la paciencia en cada barrica.
+Botón: DESCUBRE EL LEGADO
+
+---
+
+## LA HISTORIA
+Título: La Historia
+Texto:
+El tiempo es el ingrediente.
+En la penumbra de nuestras barricas, el ron no duerme, sino que se transforma.
+Respira la sabiduría de la madera y las notas de su tostado.
+Gota a gota, se forja una historia que solo los pacientes pueden probar.
+
+---
+
+## NUESTRO LEGADO
+Título: Nuestro Legado
+Texto:
+Desde 1884, la tradición nos define. Este ron es la cúspide de esa herencia.
+Una experiencia que se saborea.
+
+---
+
+## DESPEJANDO LAS DUDAS (FAQ)
+Título: Despejando las Dudas
+
+Pregunta: ¿Cuándo será la revelación?
+Respuesta: Pronto. Suscríbete y serás el primero en saberlo.
+
+Pregunta: ¿Dónde podré comprarlo?
+Respuesta: En puntos de venta selectos y preventa online exclusiva.
+
+Pregunta: ¿Es muy limitado?
+Respuesta: Absolutamente. Una joya irrepetible. Solo 40 barricas.
+
+---
+
+## FORMULARIO (LA LLAVE DEL SECRETO)
+Título: La Llave del Secreto
+Introducción: Para ser el primero en recibir el aviso de lanzamiento y acceso a la preventa exclusiva, completa el formulario.
+
+Campos:
+- Nombre
+- Correo electrónico
+- País (opcional)
+
+Opciones:
+- Acepto recibir comunicaciones de marketing de Arehucas.
+- He leído y acepto la Política de Privacidad.
+
+Texto Legal: Sus datos serán utilizados para enviarle información sobre nuestros productos. Puede retirar su consentimiento en cualquier momento.
+Botón: RECIBIR LA REVELACIÓN
+
+---
+
+## FOOTER (PIE DE PÁGINA)
+Copyright: © 2025 Destilerías Arehucas. Todos los derechos reservados.
+Enlaces:
+- Aviso Legal
+- Política de Privacidad
+- Política de Cookies
